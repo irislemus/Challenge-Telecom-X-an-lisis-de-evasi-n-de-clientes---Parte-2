@@ -27,13 +27,7 @@ Machine Learning: scikit-learn, xgboost, shap
 
 Resultados Clave
 Se obtuvo un modelo robusto y confiable, con un rendimiento superior a los modelos de referencia.
-Métrica	XGBoost Balanced (Modelo Final)	Regresión Logística Balanced (Benchmark)
-Accuracy	0.74	0.74
-Precision (Evasión)	0.51	0.50
-Recall (Evasión)	0.80	0.79
-F1 (Evasión)	0.62	0.61
-AUC ROC	0.846	0.838
-AUC PR	0.668	0.654
+
 <img width="619" height="141" alt="image" src="https://github.com/user-attachments/assets/489ac199-3521-4191-ab3f-9316a791981f" />
 
 Conclusiones y Recomendaciones
